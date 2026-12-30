@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Playfair Display", Georgia, serif;
+
+  --color-forest-950: #09261c;
+  --color-forest-900: #0f3d2e;
+  --color-forest-800: #14533c;
+  --color-forest-700: #1b6e4f;
+  --color-forest-600: #228761;
+  --color-forest-500: #2da376;
+  --color-forest-100: #e5f3ec;
+  --color-forest-50: #f2f8f5;
+
+  --color-gold-600: #a67c21;
+  --color-gold-500: #c89b3c;
+  --color-gold-400: #d9b056;
+  --color-gold-200: #edd8a3;
+  --color-gold-100: #f7eed3;
+  --color-gold-50: #fbf7eb;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+  }
+
+  body {
+    background-color: #f6f9f7;
+    color: #111c17;
+  }
+
+  .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom sleek scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #edf3ef;
+}
+::-webkit-scrollbar-thumb {
+  background: #b8c9bf;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #1b6e4f;
+}
+
+/* Subtle gold shimmer border helper */
+.gold-ring {
+  box-shadow: 0 0 0 1px rgba(200, 155, 60, 0.35), 0 18px 40px -20px rgba(15, 61, 46, 0.25);
+}
